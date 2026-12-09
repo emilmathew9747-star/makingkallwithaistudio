@@ -1,0 +1,2 @@
+-keepclassmembers class com.jarvis.assistant.data.model.** { *; }
+-keep class com.jarvis.assistant.data.model.** { *; }
